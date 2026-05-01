@@ -1,0 +1,1108 @@
+/* General Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+a:hover {
+    color: #2D68FF;
+}
+
+
+/* Photo 1: Header Styles */
+
+.top-bar {
+    background-color: #6341B4;
+    color: white;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.sub-header {
+    border-bottom: 1px solid #eee;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #888;
+}
+
+.sub-header a {
+    margin-right: 15px;
+}
+
+.main-header {
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: #6341B4;
+    margin-right: 50px;
+}
+
+.search-container {
+    flex-grow: 1;
+    display: flex;
+    max-width: 600px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 12px;
+    background: #f3f3f3;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.search-btn {
+    padding: 0 20px;
+    background: #f3f3f3;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    color: #888;
+}
+
+.user-actions {
+    display: flex;
+    gap: 25px;
+    margin-left: 40px;
+    align-items: center;
+}
+
+.cart-count {
+    background: #EF4444;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    vertical-align: top;
+}
+
+.nav-menu {
+    padding: 15px 50px;
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-menu .active {
+    color: #2D68FF;
+}
+
+
+/* Hero Section */
+
+.hero-section {
+    margin: 30px 50px;
+    background: #E8E4F3;
+    border-radius: 25px;
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    z-index: 2;
+}
+
+.badge {
+    background: #D1FAE5;
+    color: #065F46;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin: 25px 0;
+    line-height: 1.1;
+}
+
+.hero-price {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.shop-now {
+    background: #6341B4;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.price-tag {
+    color: #EF4444;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.price-tag small {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 18px;
+}
+
+
+/* Categories */
+
+.categories {
+    padding: 40px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cat-item {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cat-item:hover {
+    transform: translateY(-5px);
+}
+
+.cat-item div {
+    width: 80px;
+    height: 80px;
+    background: #f8f8f8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.cat-item p {
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* Products Section */
+
+.products-section {
+    padding: 40px 50px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 15px;
+    position: relative;
+    cursor: pointer;
+}
+
+.border-red {
+    border: 2px solid #EF4444;
+}
+
+.sale-badge {
+    background: #EF4444;
+    color: white;
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 14px;
+    height: 40px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.rating {
+    color: #FFB800;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-weight: bold;
+    color: #EF4444;
+}
+
+.price small {
+    color: #999;
+    text-decoration: line-through;
+    font-weight: normal;
+}
+
+.add-btn {
+    border: 1px solid #2D68FF;
+    color: #2D68FF;
+    background: none;
+    border-radius: 8px;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #2D68FF;
+    color: white;
+}
+
+
+/* Footer Styles */
+
+.footer {
+    padding: 70px 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    border-top: 1px solid #eee;
+    margin-top: 50px;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.footer-col p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    font-size: 13px;
+    color: #666;
+}
+
+.email-link {
+    color: #6341B4;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.app-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    width: 38px;
+    height: 38px;
+    background: #f5f5f5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #444;
+    font-size: 16px;
+}
+
+.social-links a:hover {
+    background: #6341B4;
+    color: white;
+}
+
+
+/* Bottom Copyright Bar */
+
+.copyright-bar {
+    background-color: #2D68FF;
+    color: white;
+    padding: 18px 50px;
+    font-size: 13px;
+}
+
+.copyright-bar .container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.copyright-bar a {
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+/* --- Editor's Pick Section Styles --- */
+
+.section-header p {
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+
+/*product card in in stock write  */
+
+.product-card p {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+
+/* જો તમારે પ્રોડક્ટ કાર્ડ પર હોવર ઇફેક્ટ (Hover) આપવી હોય તો */
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    border-color: #6341B4;
+}
+
+
+/* સેલ બેજ ના અલગ અલગ કલર માટે */
+
+.sale-badge.blue {
+    background: #2D68FF;
+}
+
+.sale-badge.green {
+    background: #065F46;
+}
+
+
+/* --- Heart Icon & Add to Cart Button Styles --- */
+
+
+/* Heart location set (Top-Right) */
+
+.wishlist-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 5;
+    transition: 0.3s;
+}
+
+
+/* If heart active red color */
+
+.wishlist-icon i {
+    color: #ccc;
+    /* First to gray color */
+    transition: 0.3s;
+}
+
+.wishlist-icon.active i {
+    color: #EF4444 !important;
+    /* click after red */
+}
+
+
+/* Add to Cart  */
+
+.add-to-cart-btn {
+    background-color: #2D68FF;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #1a51d6;
+    box-shadow: 0 4px 8px rgba(45, 104, 255, 0.3);
+}
+
+
+/* --- Small Newsletter Section --- */
+
+.newsletter-section {
+    background-color: #f9f9f9;
+    padding: 20px 50px;
+    /* પેડિંગ ઘટાડી દીધું છે */
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.newsletter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.newsletter-text h3 {
+    font-size: 18px;
+    /* ફોન્ટ સાઈઝ નાની કરી */
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.newsletter-text p {
+    color: #777;
+    font-size: 12px;
+    /* લખાણ નાનું કર્યું */
+}
+
+
+/* Email Input Box - Small Size */
+
+.newsletter-form-container {
+    width: 350px;
+    /* બોક્સની પહોળાઈ ઓછી કરી */
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 3px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.email-icon {
+    color: #999;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    padding: 8px;
+    width: 100%;
+    font-size: 13px;
+}
+
+.send-btn {
+    background-color: #6341B4;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* Policy Text - Lavender Color */
+
+.policy-text {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #888;
+}
+
+.policy-text a {
+    color: #967bb6;
+    /* Lavender Color */
+    text-decoration: none;
+}
+
+
+/* Round Category Icons Style */
+
+.round-categories {
+    padding: 40px 50px;
+    background: #fff;
+    overflow-x: auto;
+    /* મોબાઈલ પર સ્ક્રોલ કરવા માટે */
+}
+
+.category-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+.cat-round-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    flex: 0 0 auto;
+    width: 100px;
+    /* આઈકનની પહોળાઈ */
+    transition: 0.3s;
+}
+
+
+/* Round Box Styling */
+
+.cat-img-box {
+    width: 80px;
+    height: 80px;
+    background-color: #f8f8f8;
+    border-radius: 50%;
+    /* આનાથી ગોળ થશે */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.cat-img-box img {
+    width: 60%;
+    height: auto;
+    object-fit: contain;
+}
+
+.cat-round-item p {
+    font-size: 11px;
+    color: #333;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.2;
+}
+
+
+/* Hover Effect */
+
+.cat-round-item:hover .cat-img-box {
+    border-color: #6341B4;
+    /* લાઈનનો કલર */
+    background-color: #fff;
+    box-shadow: 0 5px 15px rgba(99, 65, 180, 0.1);
+}
+
+.cat-round-item:hover p {
+    color: #6341B4;
+}
+
+
+/* --- ગોળ કેટેગરી આઈટમ --- */
+
+.cat-round-item {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+    /* આખા આઈટમની પહોળાઈ */
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+
+/* --- ગોળ ફોટા માટેનું મુખ્ય બોક્સ --- */
+
+.img-circle {
+    width: 200px;
+    /* ગોળની પહોળાઈ */
+    height: 200px;
+    /* ગોળની ઊંચાઈ (બંને સરખા હોવા જોઈએ) */
+    background-color: #f7f7f7;
+    /* હળવો ગ્રે બેકગ્રાઉન્ડ */
+    border-radius: 50%;
+    /* આનાથી પરફેક્ટ ગોળ થશે */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    overflow: hidden;
+    /* આ સૌથી મહત્વનું છે: બહાર જતો ફોટો કાપી નાખશે */
+    border: 2px solid #eee;
+    /* આછો બોર્ડર */
+    transition: 0.3s ease-in-out;
+}
+
+
+/* --- આખા ગોળમાં ફોટો ફિટ કરવા માટે (GAP FILL) --- */
+
+.img-circle img {
+    width: 100%;
+    /* ગોળની પૂરી પહોળાઈ લેશે */
+    height: 100%;
+    /* ગોળની પૂરી ઊંચાઈ લેશે */
+    object-fit: cover;
+    /* આ સૌથી જાદુઈ લાઈન છે: ફોટાને દબાવ્યા વગર આખા બોક્સમાં ભરી દેશે (Crop કરશે) */
+    display: block;
+}
+
+
+/* --- Hover Effect (જ્યારે માઉસ ઉપર લઈ જઈએ) --- */
+
+.cat-round-item:hover .img-circle {
+    transform: translateY(-10px);
+    /* થોડું ઉપર જશે */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    border-color: #6341B4;
+    /* તમારી થીમ મુજબનો પર્પલ બોર્ડર */
+}
+
+
+/* --- લખાણ (Fruits & Vegetables) --- */
+
+.cat-round-item p {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.cat-round-item:hover p {
+    color: #6341B4;
+    /* લખાણ પણ પર્પલ થશે */
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* એક લાઈનમાં ૪ પ્રોડક્ટ */
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+/* આ કોડ CSS માં સૌથી નીચે મૂકી દો */
+
+.product-card.hide {
+    display: none !important;
+}
+
+
+/* સ્મૂધ ઇફેક્ટ માટે */
+
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    /* આનાથી કાર્ડ્સ બાજુ-બાજુમાં ગોઠવાઈ જશે */
+    gap: 20px;
+    padding: 40px 50px;
+}
+
+.product-card {
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    padding: 15px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.product-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+
+/* આનાથી કાર્ડ્સ બાજુ-બાજુમાં ગોઠવાઈ જશે */
+
+.product-container {
+    display: grid;
+    /* એક લાઈનમાં ૪ પ્રોડક્ટ બતાવવા માટે, મોબાઈલમાં આપોઆપ એડજસ્ટ થશે */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    /* કાર્ડ્સ વચ્ચેની જગ્યા */
+    padding: 20px;
+    max-width: 1200px;
+    /* પેજની મર્યાદા */
+    margin: 0 auto;
+    /* સેન્ટરમાં લાવવા માટે */
+}
+
+
+/* કાર્ડની ડિઝાઈન થોડી સારી કરવા માટે */
+
+.product-card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-image img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    /* ફોટો ખેંચાય નહીં તે માટે */
+}
+
+
+/* આ મેઈન બોક્સ છે જેમાં બધા કાર્ડ્સ છે */
+
+.product-grid {
+    display: grid;
+    /* અહીં '4' લખવાથી એક લાઈનમાં ફિક્સ 4 કાર્ડ્સ આવશે */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    /* કાર્ડ્સ વચ્ચેની જગ્યા */
+    padding: 20px;
+    max-width: 1200px;
+    /* પેજની કુલ પહોળાઈ */
+    margin: 0 auto;
+    /* સેન્ટરમાં લાવવા માટે */
+}
+
+
+/* પ્રોડક્ટ કાર્ડની ડિઝાઈન */
+
+.product-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-sizing: border-box;
+    /* પેડિંગને લીધે સાઈઝ ન વધે તે માટે */
+}
+
+
+/* મોબાઈલ માટે (જો ફોનમાં જોવું હોય તો ૨ કે ૧ લાઈન કરવી પડે) */
+
+@media (max-width: 992px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* ટેબલેટમાં ૨ કાર્ડ */
+    }
+}
+
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: repeat(1, 1fr);
+        /* મોબાઈલમાં ૧ કાર્ડ */
+    }
+}
+
+
+/* મેઈન ગ્રીડ જે ૧ લાઈનમાં ૪ કાર્ડ રાખશે */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* ફિક્સ ૪ કોલમ */
+    gap: 15px;
+    padding: 20px;
+}
+
+
+/* કાર્ડની સાઈઝ નાની કરવા માટે */
+
+.product-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    padding: 15px;
+    width: 100%;
+    /* ગ્રીડ મુજબ એડજસ્ટ થશે */
+    max-width: 260px;
+    /* આનાથી કાર્ડ બહુ મોટું નહીં થાય */
+    text-align: center;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ઈમેજને નાની અને સેન્ટરમાં રાખવા માટે */
+
+.product-img-container img {
+    width: 100px;
+    /* ઈમેજની સાઈઝ અહીંથી નાની-મોટી કરી શકાશે */
+    height: 100px;
+    object-fit: contain;
+    margin: 10px auto;
+    display: block;
+}
+
+
+/* લખાણ (Title) માટે */
+
+.product-card h3 {
+    font-size: 13px;
+    color: #333;
+    height: 38px;
+    overflow: hidden;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+.stock-text {
+    font-size: 11px;
+    color: green;
+    margin-bottom: 8px;
+}
+
+
+/* બટન્સ એક લાઈનમાં રાખવા */
+
+.footer-btns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.admin-name {
+    color: red;
+    /* ફક્ત આ નામ જ લાલ થશે */
+    font-weight: bold;
+    /* નામ થોડું ઘાટું દેખાશે */
+}
+
+.product-meta {
+    font-size: 10px;
+    color: #888;
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+
+/* આખા ગ્રીડ માટે */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* ૧ લાઈનમાં ૪ કાર્ડ */
+    gap: 20px;
+}
+
+
+/* ૧ લાઈનમાં ૪ કાર્ડ્સ માટેનું સેટિંગ */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* ૧ લાઈનમાં ૪ કોલમ */
+    gap: 20px;
+    padding: 20px;
+}
+
+
+/* કાર્ડની અંદરની ડિઝાઈન */
+
+.product-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Naman અને Date માટેનું લખાણ (કાર્ડના અંતમાં) */
+
+.product-meta {
+    font-size: 10px;
+    color: #888;
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top: 1px solid #f5f5f5;
+    /* ઉપર આછી લાઈન */
+    text-align: center;
+}
+
+
+/* ઈમેજ સાઈઝ કંટ્રોલ */
+
+.product-img-container img {
+    max-height: 120px;
+    width: auto;
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    font-size: 24px;
+    /* આઈકન મોટું કરવા */
+    margin: 0 10px;
+    /* આઈકન્સ વચ્ચે જગ્યા */
+    color: #555;
+    /* સાદો ગ્રે કલર */
+    transition: 0.3s;
+    /* સ્મૂધ ઇફેક્ટ માટે */
+    text-decoration: none;
+    /* લાઈન દૂર કરવા */
+}
+
+
+/* હોવર ઇફેક્ટ (માઉસ લઈ જઈએ ત્યારે કલર બદલાશે) */
+
+.social-links a:hover {
+    transform: translateY(-5px);
+    /* થોડું ઉપર જશે */
+}
+
+
+/* અલગ અલગ બ્રાન્ડ કલર્સ (Optional) */
+
+.fa-instagram:hover {
+    color: #E1306C;
+}
+
+
+/* Insta Pink */
+
+.fa-facebook:hover {
+    color: #4267B2;
+}
+
+
+/* FB Blue */
+
+.fa-twitter:hover {
+    color: #1DA1F2;
+}
+
+
+/* Twitter Blue */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    /* પાછળનો ભાગ કાળો કરવા */
+    z-index: 10000;
+    display: none;
+    /* શરૂઆતમાં છુપાયેલું */
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-agree {
+    background: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-later {
+    background: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
